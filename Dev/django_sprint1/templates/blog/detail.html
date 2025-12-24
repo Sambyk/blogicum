@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Публикация {{ post.id }}{% endblock %}
+
+{% block content %}
+<article>
+    <h2>{{ post.location }}</h2>
+    <p><strong>{{ post.date }}</strong></p>
+    <p>{{ post.text|linebreaks }}</p>
+</article>
+{% endblock %}
